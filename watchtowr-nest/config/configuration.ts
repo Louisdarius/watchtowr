@@ -1,0 +1,15 @@
+export default () => ({
+  port: process.env.PORT || 5018,
+  jwtAccessSecret: process.env.JWT_ACCESS_SECRET,
+  jwtRefreshSecret: process.env.JWT_REFRESH_SECRET,
+  jwtAccessExpiryTime: process.env.JWT_ACCESS_EXPIRY_TIME,
+  jwtRefreshExpiryTime: process.env.JWT_REFRESH_EXPIRY_TIME,
+  redisUrl: process.env.REDIS_URL,
+  redisExpireTime: process.env.REDIS_EXPIRY_TIME,
+  tasksRedisKey: process.env.TASKS_REDIS_KEY,
+  usersRedisKey: process.env.USERS_REDIS_KEY,
+  nodeEnv: process.env.NODE_ENV,
+  mailerPassword: process.env.MAILER_PASSWORD,
+  mailerEmail: process.env.MAILER_EMAIL,
+  frontendUrl: process.env.FRONTEND_URL,
+});
